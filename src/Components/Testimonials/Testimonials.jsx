@@ -22,7 +22,7 @@ const Testimonials = () => {
             tx += 25;
         }
         slider.current.style.transform = `translateX(${tx}%)`;
-    }
+    } 
     return (
         <div className='testimonials'>
             <img src={next_icon} className='next-btn' onClick={slideForward}  />
